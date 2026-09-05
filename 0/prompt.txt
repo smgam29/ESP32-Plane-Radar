@@ -1,0 +1,1 @@
+the case allows access to press one button only, the one that changes the radar distance. not sure if it's reset or boot
