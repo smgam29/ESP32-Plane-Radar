@@ -1,0 +1,20 @@
+can you do this after: Yes—that’s a better model. We can replace the three fixed toggles with a label picker that permits at most three items per aircraft.
+
+Available choices:
+
+- Callsign
+- Aircraft type
+- Altitude
+- Registration
+- Ground speed
+- Climb/descent rate
+- Squawk
+- Aircraft category
+- Navigation modes (compact flags such as `AP`, `ALT`, `LNAV`)
+- Military marker
+
+The screen will keep its current compact layout: selected items appear as up to three short lines beside each aircraft. The web page will prevent selecting a fourth item and clearly say why.
+
+Emergency status should be separate from that limit: if an aircraft reports an emergency, its label and icon can switch to a high-contrast red/orange alert colour regardless of the selected labels. That keeps it visible without costing one of the three label slots.
+
+I’d leave data quality out, as you suggested.
