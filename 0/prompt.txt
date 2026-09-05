@@ -1,0 +1,22 @@
+<recommended_plugins>
+Here is a list of plugins that are available but not installed.
+
+- Atlassian Rovo (atlassian-rovo@openai-curated-remote)
+- Box (box@openai-curated-remote)
+- Figma (figma@openai-curated-remote)
+- Google Calendar (google-calendar@openai-curated-remote)
+- Notion (notion@openai-curated-remote)
+- Outlook Calendar (outlook-calendar@openai-curated-remote)
+- Outlook Email (outlook-email@openai-curated-remote)
+- SharePoint (sharepoint@openai-curated-remote)
+- Slack (slack@openai-curated-remote)
+- Teams (teams@openai-curated-remote)
+</recommended_plugins>
+
+<environment_context>
+  <cwd>/Users/scott/Documents/github/lil-desk-radar</cwd>
+  <shell>zsh</shell>
+  <current_date>2026-09-02</current_date>
+  <timezone>Europe/London</timezone>
+  <filesystem><workspace_roots><root>/Users/scott/Documents/github/lil-desk-radar</root></workspace_roots><permission_profile type="managed"><file_system type="restricted"><entry access="read"><special>:root</special></entry><entry access="write"><path>/Users/scott/Documents/github/lil-desk-radar</path></entry><entry access="write"><special>:slash_tmp</special></entry><entry access="write"><special>:tmpdir</special></entry><entry access="write"><path>/Users/scott/.codex/visualizations/2026/09/02/01a06163-0bd8-7ae2-9adc-5563419ee1f8</path></entry><entry access="read"><path>/Users/scott/Documents/github/lil-desk-radar/.git</path></entry><entry access="read"><path>/Users/scott/Documents/github/lil-desk-radar/.agents</path></entry><entry access="read"><path>/Users/scott/Documents/github/lil-desk-radar/.codex</path></entry></file_system></permission_profile></filesystem>
+</environment_context>
