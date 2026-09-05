@@ -1,0 +1,1 @@
+good. seeing as we already have a database of the airports and i'm assuming we already have the co-ordinates, can we add an option for the user to choose their base radar location as an airport?
