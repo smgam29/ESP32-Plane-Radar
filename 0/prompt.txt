@@ -1,0 +1,1 @@
+why don't we add them all as options but allow a max of three to be selected at any time. i don't think data quality is useful so that can be omitted. perhaps emergency status could be different, where the label is in a different colour?
