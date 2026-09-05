@@ -1,0 +1,107 @@
+I want to fork and extend this existing ESP32 aircraft radar project:
+
+[https://github.com/MatixYo/ESP32-Plane-Radar](https://github.com/MatixYo/ESP32-Plane-Radar)
+
+Hardware:
+
+- ESP32-C3 Super Mini
+- 4 MB flash
+- 1.28" round GC9A01 240x240 SPI display
+- Single rear/onboard button
+- USB-C powered
+- Wi-Fi is 2.4 GHz only
+
+The current project already works and should be treated as the baseline. I do NOT want to rewrite the radar from scratch.
+
+My goal is to build an MVP that adds a simple local web interface and makes future firmware updates easy for testers.
+
+MVP priorities:
+
+1. Preserve all existing radar functionality
+
+   - Live ADS-B aircraft data
+   - Existing radar rendering
+   - Existing Wi-Fi setup
+   - Existing button behavior
+   - Existing saved configuration
+
+2. Add firmware versioning
+
+   - Add a clear firmware version constant
+   - Make the version available to both firmware and web UI
+
+3. Add OTA firmware update support
+
+   - ESP32-C3 has 4 MB flash
+   - Use an OTA-capable partition scheme with two application slots if practical
+   - Existing configuration must survive firmware updates
+   - A failed firmware upload should not destroy the currently working firmware
+   - Do not require esptool for normal tester updates
+
+4. Add a tiny local web app
+
+   - Accessible from the same local Wi-Fi network
+   - Prefer plane-radar.local via mDNS if practical
+   - Plain HTML/CSS/JS is preferred; avoid heavy frameworks
+   - Keep web assets small because RAM/flash are limited
+
+Initial web page should show:
+
+Plane Radar
+
+Status
+
+- Firmware version
+- Wi-Fi connection state
+- Current IP address
+- Current configured latitude/longitude if available
+
+Firmware
+
+- Choose firmware .bin
+- Install update
+- Upload progress
+- Clear success/failure messages
+- Reboot after a successful update
+
+5. Prepare architecture for later settings
+   Do not necessarily build these yet, but design the configuration layer so we can later add:
+
+- Change latitude / longitude
+- “Use my current location” from the browser
+- Radar orientation offset, 0–359 degrees
+- UI themes
+- Default radar range
+
+Existing hardware/software constraints:
+
+- ESP32-C3 is single-core
+- RAM is limited, so avoid large buffers and unnecessary JSON copies
+- Display is 240x240 over SPI
+- 4 MB flash means OTA partition sizing matters
+- The radar currently relies on internet APIs for aircraft data
+
+Development approach:
+
+- Make the smallest possible changes to the existing project
+- Avoid large refactors during the first iteration
+- Keep existing behavior working
+- Add features incrementally
+- Prefer simple, maintainable embedded C++ over abstractions/frameworks
+
+First task:
+
+Inspect the repository structure, build configuration, partition layout, existing Wi-Fi/configuration code, button handling, and current persistence mechanism.
+
+Then give me:
+
+1. A concise summary of how the existing project is structured.
+2. Where you recommend adding the OTA/web functionality.
+3. Whether the current partition layout supports OTA.
+4. Whether existing settings are stored in NVS/Preferences or elsewhere.
+5. Any risks or blockers you see.
+6. A concrete implementation plan broken into small commits.
+
+Do NOT start making large changes yet.
+
+After the plan, we will implement the first step: create a clean baseline fork/build that behaves exactly like the current firmware.
