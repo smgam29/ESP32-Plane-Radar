@@ -1,0 +1,1 @@
+let's flash the connected planeradar to the original firmware so we can test the install
