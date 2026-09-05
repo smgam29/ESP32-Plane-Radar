@@ -1,0 +1,1 @@
+what happens if two or more devices are connected to the same network? perhaps we should add a four digit randm string to the name of each one as an identifier? any better ideas?
