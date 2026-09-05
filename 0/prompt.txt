@@ -1,0 +1,1 @@
+can you package the latest software into the custom firmware installer as we build for people on the original build. can you build a lightweight mac installer package to make the process of uploading to our firmware easy?
