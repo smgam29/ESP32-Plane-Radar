@@ -1,0 +1,1 @@
+one more change for the night - can we add a flag to reduce the brightness/opacity of the radar rings by 50% to help with readability and provide some depth?
